@@ -16,7 +16,7 @@ The repository contains the deployment application and saved model artifacts.
 ## 2. Project Objective
 
 The application is designed to:
-
+ 
 * Collect health-related user inputs through a Streamlit interface.
 * Scale numerical input variables using a saved scaler.
 * Encode categorical variables into machine-readable features.
